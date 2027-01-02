@@ -3,10 +3,12 @@
 
 Backend developer working mostly in dam3nelga.
 
-<!-- docs:development:b3ef705a -->
-## Development
+### Currently working on
 
-Keep changes small and focused so they are easy to review.
+- Building and documenting small projects.
 
-- Keep the diff focused on the reported issue.
-<!-- /docs:development:b3ef705a -->
+<img src="https://github-profile-trophy.vercel.app/?username=dam3nelga&theme=merko&no-frame=true&row=1&column=4" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dam3nelga&layout=compact&theme=merko" height="150" />
+
+![Profile views](https://komarev.com/ghpvc/?username=dam3nelga&color=F05138)
